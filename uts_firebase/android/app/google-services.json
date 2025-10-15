@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "66011916921",
+    "project_id": "utszakifb",
+    "storage_bucket": "utszakifb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66011916921:android:c4d9a56b2b5f99563c02a8",
+        "android_client_info": {
+          "package_name": "com.example.uts_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdz--E4xVC38yevh6RXEgB9wh-7yhQVEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
